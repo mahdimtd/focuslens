@@ -1,8 +1,9 @@
 [project]
-name = "drowsiness-detection"
+name = "focuslens"
 version = "0.1.0"
-description = "Drowsiness detection with MediaPipe Face Landmarker (Eye Aspect Ratio demo)"
-requires-python = ">=3.10"
+description = "Webcam eye-break reminder for long screen sessions (MediaPipe Face Landmarker + EAR)"
+readme = "README.md"
+requires-python = ">=3.11"
 dependencies = [
     "mediapipe>=1.0.0",
     # mediapipe already pulls in opencv-contrib-python, so do not add opencv-python
@@ -12,4 +13,12 @@ dependencies = [
     "matplotlib",
     "ipykernel",
     "jupyterlab",
+    "pystray>=0.19.5",
+    "pillow",
 ]
+
+[project.scripts]
+focuslens = "focuslens.app:main"
+
+[tool.uv]
+package = true

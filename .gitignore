@@ -8,3 +8,6 @@ wheels/
 notebook/
 # Virtual environments
 .venv
+# Tool caches
+.ruff_cache/
+.pytest_cache/
